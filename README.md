@@ -1,14 +1,16 @@
 # AppGongbang (앱공방)
 
-**Pick a template, get a working business app.** A single Windows exe that turns a template — leave requests, approvals, inventory, bookings, quotes and 12 more — into a small web app for your team: kanban approval flows, forms that build themselves from the fields, calendars, and a phone-friendly page for staff or customers.
+**Pick a template, get a working business app — or a website — and export it as an .exe or .apk.** A single Windows exe that turns a template — leave requests, approvals, inventory, bookings, quotes and 12 more — into a small web app for your team: kanban approval flows, forms that build themselves from the fields, calendars, and a phone-friendly page for staff or customers.
 
-![AppGongbang demo: a leave-request app with a kanban approval board, a new-request form, a calendar and a phone form](images/demo.gif)
+![AppGongbang demo: creating a leave-request app with a kanban approval board, then editing a restaurant website and exporting it as an .exe and .apk](images/demo.gif)
 
 **Install:** download `AppGongbang.exe` from [Releases](https://github.com/swbins/appgongbang/releases/latest) (Windows 10/11, single file, no installer). It opens in your browser.
 
 - **17 templates** — leave & approvals, e-approval, attendance, bookings, clinic, club, construction site, small ERP, freelance, help desk, hiring, intranet wiki, inventory, orders, quotes, company car log, stock ledger
 - **Approval flows** — stages on a kanban board, who may move a card, signatures, comments and an inbox
 - **Staff / customer page** — on the same Wi-Fi, a submit-only form or per-account "my items", add it to the phone home screen
+- **Website builder** — 6 starters, 5 layouts, click text to edit, link buttons to your own booking/request forms, export plain files for any free static host
+- **Export as an app** — a standalone Windows program (.exe) or Android app (.apk) with your own name and icon; no SDK to install
 - **Change anything** — tables, fields, views, dashboards and automations from the screen, or describe it to an AI chatbot you already use
 - **Your data stays on your PC** — SQLite in a local folder (MySQL/MariaDB optional), backup to one zip file
 
@@ -20,7 +22,7 @@ Free. No account, no telemetry. The UI is in Korean.
 
 ## 한국어
 
-**앱공방 — 업무 앱, 틀 고르면 바로**
+**앱공방 — 업무 앱도 홈페이지도, 틀 고르면 바로**
 
 휴가 신청은 메신저로, 재고는 엑셀로, 예약은 수첩에 적고 계신가요? 앱공방은 **틀 하나를 고르면 우리 회사 업무 앱이 바로 생기는** 프로그램입니다.
 결재 칸반 · 입력 창 · 달력 · 폰 신청서까지 한 번에 생기고, 표와 칸은 화면에서 마음대로 고칩니다. **무료**이고, 데이터는 내 PC 에만 있습니다.
@@ -62,6 +64,28 @@ Free. No account, no telemetry. The UI is in Korean.
 틀은 시작점일 뿐입니다 — 표 · 칸 · 화면을 더하고 빼고, 틀 없이 처음부터 만들 수도 있습니다.
 
 ![틀 갤러리 — 시공 현장 관리 공정 칸반](images/templates/construction.png)
+
+## 홈페이지 만들기
+
+가게 · 회사 · 학원 · 작업실 · 모임 · 행사 틀 여섯 개에서 골라 여러 쪽 홈페이지를 만듭니다. 글은 화면에서 눌러 고치고, 사진은 자리를 눌러 넣습니다.
+예약 · 신청 단추를 앱공방 업무 앱에 이을 수 있고, 다 되면 파일(.zip)로 받아 무료 호스팅에 올립니다.
+
+![홈페이지 고치기 화면](images/site.png)
+
+## 앱으로 만들기
+
+만든 업무 앱이나 홈페이지를 이름과 아이콘을 정해 뽑습니다. 개발 도구를 따로 깔지 않습니다.
+
+| | 업무 앱 | 홈페이지 |
+|---|---|---|
+| **PC 프로그램(.exe)** | 그 앱만 담은 프로그램. 자료는 받은 사람 PC 에 따로 쌓임 | 인터넷 없이 창으로 열림 |
+| **안드로이드 앱(.apk)** | 앱공방이 켜진 PC(같은 와이파이)나 인터넷 주소에 연결 | 통째로 담아 인터넷 없이 열림 |
+| **아이폰** | 「홈 화면에 추가」 | 「홈 화면에 추가」 |
+
+- 서명이 없는 exe 라 처음 열 때 윈도우가 막을 수 있습니다(「추가 정보」 → 「실행」). apk 는 폰에서 「출처를 알 수 없는 앱」을 한 번 허용해야 깔립니다(안드로이드 7 이상).
+- apk 는 플레이 스토어에 올릴 수 없습니다. 고쳐서 다시 뽑은 것은 덮어 깔립니다 — 데이터 폴더의 `apk-key.pem` 을 잃어버리지 마세요.
+
+![앱으로 만들기 화면](images/make.png)
 
 ## 할 수 있는 것
 

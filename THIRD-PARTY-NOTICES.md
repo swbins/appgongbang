@@ -1,6 +1,6 @@
 # 서드파티 고지 (Third-party notices)
 
-`AppGongbang.exe` 에는 아래 오픈소스가 들어 있습니다. 라이선스 원문은 [`licenses/`](licenses/) 폴더에 있습니다.
+`AppGongbang.exe` 와 앱공방으로 뽑은 PC 프로그램(.exe)에는 아래 오픈소스가 들어 있습니다. 라이선스 원문은 [`licenses/`](licenses/) 폴더에 있습니다.
 
 | 구성 요소 | 판 | 라이선스 | 원문 |
 |---|---|---|---|
@@ -18,6 +18,8 @@
 | [github.com/remyoudompheng/bigfft](https://github.com/remyoudompheng/bigfft) | 2023-01-29 | BSD-3-Clause | [github.com_remyoudompheng_bigfft-LICENSE.txt](licenses/github.com_remyoudompheng_bigfft-LICENSE.txt) |
 | [golang.org/x/sys](https://cs.opensource.google/go/x/sys) | v0.49.0 | BSD-3-Clause | [golang.org_x_sys-LICENSE.txt](licenses/golang.org_x_sys-LICENSE.txt) |
 | [Sunflower](https://fonts.google.com/specimen/Sunflower) 글꼴(Medium, 한글 일부만 담음) | — | SIL OFL 1.1 | [Sunflower-OFL.txt](licenses/Sunflower-OFL.txt) |
+
+뽑은 안드로이드 앱(.apk)에는 위 구성 요소가 들어 있지 않습니다. 제목 글꼴로 「둥근 제목」 을 고른 홈페이지에는 Sunflower 글꼴과 그 라이선스(`font/ofl.txt`)가 함께 들어갑니다.
 
 **MPL-2.0 구성 요소(go-sql-driver/mysql)** — 고치지 않고 그대로 썼습니다. 소스는 위 원본 저장소의 `v1.10.1` 태그에서 받을 수 있습니다.
 
