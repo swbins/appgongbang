@@ -1,20 +1,22 @@
 # AppGongbang (앱공방)
 
-**Pick a template, get a working business app — or a website — and export it as an .exe or .apk.** A single Windows exe that turns a template — leave requests, approvals, inventory, bookings, quotes and 12 more — into a small web app for your team: kanban approval flows, forms that build themselves from the fields, calendars, and a phone-friendly page for staff or customers.
+**Pick a template, get a working business app — or a website — and export it as an .exe or .apk.** A single Windows exe that turns a template — leave requests, approvals, inventory, bookings, quotes and 13 more — into a small web app for your team: kanban approval flows, forms that build themselves from the fields, calendars, and a phone-friendly page for staff or customers.
 
 ![AppGongbang demo: creating a leave-request app with a kanban approval board, then editing a restaurant website and exporting it as an .exe and .apk](images/demo.gif)
 
 **Install:** download `AppGongbang.exe` from [Releases](https://github.com/swbins/appgongbang/releases/latest) (Windows 10/11, single file, no installer). It opens in your browser.
 
-- **17 templates** — leave & approvals, e-approval, attendance, bookings, clinic, club, construction site, small ERP, freelance, help desk, hiring, intranet wiki, inventory, orders, quotes, company car log, stock ledger
+- **18 templates** — leave & approvals, e-approval, attendance, bookings, clinic, club, construction site, small ERP, freelance, help desk, hiring, intranet wiki, inventory, orders, quotes, online-shop orders, company car log, stock ledger
 - **Approval flows** — stages on a kanban board, who may move a card, signatures, comments and an inbox
 - **Staff / customer page** — on the same Wi-Fi, a submit-only form or per-account "my items", add it to the phone home screen
+- **Online-shop orders** — import order spreadsheets, combine shipments, tracking numbers, barcode check, returns
+- **Security** — two-step login, HTTPS for Wi-Fi sharing, per-field permissions
 - **Website builder** — 6 starters, 5 layouts, click text to edit, link buttons to your own booking/request forms, export plain files for any free static host
 - **Export as an app** — a standalone Windows program (.exe) or Android app (.apk) with your own name and icon; no SDK to install
 - **Change anything** — tables, fields, views, dashboards and automations from the screen, or describe it to an AI chatbot you already use
 - **Your data stays on your PC** — SQLite in a local folder (MySQL/MariaDB optional), backup to one zip file
 
-Free. No account, no telemetry. The UI is in Korean.
+Free. No account, no telemetry (a once-a-day check for new releases can be turned off). The UI is in Korean.
 
 [한국어 설명 ↓](#한국어)
 
@@ -29,6 +31,8 @@ Free. No account, no telemetry. The UI is in Korean.
 
 ![휴가·결재 앱 — 결재함 칸반](images/templates/leave.png)
 
+![첫 화면 — 서랍장 하나가 앱 하나](images/home.png)
+
 ## 받기
 
 👉 **[최신 판 받기 (Releases)](https://github.com/swbins/appgongbang/releases/latest)** — `AppGongbang.exe` 하나, 설치 과정 없음
@@ -39,7 +43,7 @@ Free. No account, no telemetry. The UI is in Korean.
 - 받은 파일 확인(PowerShell): `Get-FileHash .\AppGongbang.exe` → 릴리스 노트의 SHA256 과 같으면 그대로 받은 것입니다.
 - 처음 열면 관리자 비밀번호를 정합니다. 끄려면 첫 화면의 「앱공방 끄기」.
 
-## 업무 틀 17개
+## 업무 틀 18개
 
 | 틀 | 들어 있는 것 |
 |---|---|
@@ -57,6 +61,7 @@ Free. No account, no telemetry. The UI is in Korean.
 | 사내 게시판·위키 | 공지 · 문서(마크다운) |
 | 재고 관리 | 매입처 · 품목 · 입출고, 부족 여부 표시 |
 | 고객·주문 관리 | 고객 · 상품 · 주문 흐름 |
+| 쇼핑몰 주문 모으기 | 쇼핑몰마다 받은 주문서를 한 표로 · 합포장 · 송장 · 검수 · 반품 |
 | 견적 관리 | 견적 요청 · 견적서 인쇄 · 수주 |
 | 법인차 운행기록부 | 차량 · 운행 기록 · 주유·정비 비용 |
 | 증권 기록장 | 종목 · 매매 · 배당 · 보유 평가 |
@@ -64,6 +69,8 @@ Free. No account, no telemetry. The UI is in Korean.
 틀은 시작점일 뿐입니다 — 표 · 칸 · 화면을 더하고 빼고, 틀 없이 처음부터 만들 수도 있습니다.
 
 ![틀 갤러리 — 시공 현장 관리 공정 칸반](images/templates/construction.png)
+
+![쇼핑몰 주문 모으기 — 주문 흐름](images/templates/mallorders.png)
 
 ## 홈페이지 만들기
 
@@ -89,18 +96,20 @@ Free. No account, no telemetry. The UI is in Korean.
 
 ## 할 수 있는 것
 
-- **결재 흐름** — 단계를 칸반으로, 누가 넘길 수 있는지(역할 · 사람 칸), 서명 칸, 댓글 · 멘션 · 알림함
+- **결재 흐름** — 단계를 칸반으로, 누가 넘길 수 있는지(역할 · 사람 칸), 결재함에서 한꺼번에, 대리 결재 · 회수 · 참조, 서명 칸, 댓글 · 멘션 · 알림함
+- **쇼핑몰 주문** — 주문서 엑셀을 칸 맞춰 넣기, 합포장, 송장 파일, 바코드 검수, 반품, 바깥 API 로 주문 가져오기 · 송장 보내기 · 재고 맞추기
+- **보안** — 2단계 로그인, 와이파이 공유 https, 칸마다 「보기만」·「숨김」, 비밀번호 · API 키 잠가 두기
 - **화면** — 목록 · 칸반 · 달력(월 · 주, 끌어 옮기기) · 대시보드 · 인쇄(결재란 · 신청서 모양)
 - **사용자 화면** — 같은 와이파이의 폰 · 다른 PC 에서 신청서만, 또는 직원 · 고객 계정으로 「내 것만」. 폰 홈 화면에 바로가기(https 로 열면 앱처럼 설치)
 - **팀 메신저 · 알림** — 앱 안 메신저, 메일 알림(내 지메일 · 네이버 계정으로), 웹 푸시(https 로 열 때)
 - **자동화 · 연결** — 값이 바뀌면 알림 · 다른 표에 쓰기, 바깥 API 부르기, 바깥에서 부를 API 키
 - **고치기** — 표 · 칸 · 화면을 화면에서, 또는 쓰시는 AI 챗봇(무료판도 됨)에 부탁을 붙여 넣어서. 이 PC 에 Claude Code · Ollama 가 있으면 바로 받기
-- **자료** — 엑셀(CSV) 내보내기 · 가져오기, 이력 · 되돌리기, 휴지통, 백업 파일 하나로 통째 옮기기
+- **자료** — 엑셀(CSV) 내보내기 · 가져오기, 이력 · 되돌리기, 휴지통, 하루 한 번 자동 백업, 백업 파일 하나로 통째 옮기기
 - **데이터 저장소** — 기본은 SQLite(파일 하나), 원하면 MySQL · MariaDB
 
 ## 내 데이터
 
-모든 표 · 자료 · 첨부 파일은 **내 PC 안**(`%LOCALAPPDATA%\AppGongbang`)에만 있습니다. 계정 가입 · 사용 통계 · 광고가 없고, 만든 사람에게 아무것도 보내지 않습니다.
+모든 표 · 자료 · 첨부 파일은 **내 PC 안**(`%LOCALAPPDATA%\AppGongbang`)에만 있습니다. 계정 가입 · 사용 통계 · 광고가 없고, 만든 사람에게 아무것도 보내지 않습니다. 새 판이 나왔는지만 하루 한 번 GitHub 에서 읽습니다(끌 수 있음).
 지우려면 실행 파일과 그 폴더를 지우면 됩니다.
 
 - [개인정보 처리 안내](PRIVACY.md)

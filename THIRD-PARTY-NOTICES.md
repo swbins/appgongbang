@@ -17,6 +17,8 @@
 | [github.com/ncruces/go-strftime](https://github.com/ncruces/go-strftime) | v1.1.0 | MIT | [github.com_ncruces_go-strftime-LICENSE.txt](licenses/github.com_ncruces_go-strftime-LICENSE.txt) |
 | [github.com/remyoudompheng/bigfft](https://github.com/remyoudompheng/bigfft) | 2023-01-29 | BSD-3-Clause | [github.com_remyoudompheng_bigfft-LICENSE.txt](licenses/github.com_remyoudompheng_bigfft-LICENSE.txt) |
 | [golang.org/x/sys](https://cs.opensource.google/go/x/sys) | v0.49.0 | BSD-3-Clause | [golang.org_x_sys-LICENSE.txt](licenses/golang.org_x_sys-LICENSE.txt) |
+| [React](https://github.com/facebook/react)(react · react-dom · scheduler) | 19.3.1 · scheduler 0.28.0 | MIT | [react-LICENSE.txt](licenses/react-LICENSE.txt) |
+| [three.js](https://github.com/mrdoob/three.js) | 0.188.0 | MIT | [three-LICENSE.txt](licenses/three-LICENSE.txt) |
 | [Sunflower](https://fonts.google.com/specimen/Sunflower) 글꼴(Medium, 한글 일부만 담음) | — | SIL OFL 1.1 | [Sunflower-OFL.txt](licenses/Sunflower-OFL.txt) |
 
 뽑은 안드로이드 앱(.apk)에는 위 구성 요소가 들어 있지 않습니다. 제목 글꼴로 「둥근 제목」 을 고른 홈페이지에는 Sunflower 글꼴과 그 라이선스(`font/ofl.txt`)가 함께 들어갑니다.
